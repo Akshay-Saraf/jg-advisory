@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Long Gifted Squirrel</title>
+    <meta property="og:title" content="Long Gifted Squirrel" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Roboto;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: normal;
+        line-height: 1.55;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./index.css" rel="stylesheet" />
+
+      <div class="home-container1">
+        <navigation-wrapper class="navigation-wrapper">
+          <!--Navigation component-->
+          <div class="navigation-container1">
+            <div class="navigation-container2">
+              <div class="navigation-container3">
+                <style>
+                  body.navigation-lock {
+                    overflow: hidden;
+                  }
+                  @media (prefers-reduced-motion: reduce) {
+                  .navigation-link, .navigation-logo, .navigation-toggle, .navigation-toggle-icon, .navigation-menu {
+                    transition: none;
+                  }
+                  .navigation-link::after {
+                    transition: none;
+                  }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="navigation-container4">
+              <div class="navigation-container5">
+                <script defer="" data-name="navigation">
+                  (function(){
+                    const navigation = document.getElementById('navigation')
+                    const navigationToggle = document.getElementById('navigationToggle')
+                    const navigationMenu = document.getElementById('navigationMenu')
+                    const body = document.body
+
+                    // Toggle mobile navigation
+                    function toggleNavigation() {
+                      const isOpen = navigation.classList.contains('navigation-open')
+
+                      if (isOpen) {
+                        closeNavigation()
+                      } else {
+                        openNavigation()
+                      }
+                    }
+
+                    function openNavigation() {
+                      navigation.classList.add('navigation-open')
+                      navigationToggle.setAttribute('aria-expanded', 'true')
+                      body.classList.add('navigation-lock')
+
+                      // Focus management
+                      const firstLink = navigationMenu.querySelector('a')
+                      if (firstLink) {
+                        firstLink.focus()
+                      }
+                    }
+
+                    function closeNavigation() {
+                      navigation.classList.remove('navigation-open')
+                      navigationToggle.setAttribute('aria-expanded', 'false')
+                      body.classList.remove('navigation-lock')
+                    }
+
+                    // Event listeners
+                    navigationToggle.addEventListener('click', toggleNavigation)
+
+                    // Close navigation when clicking outside
+                    document.addEventListener('click', function (event) {
+                      if (
+                        !navigation.contains(event.target) &&
+                        navigation.classList.contains('navigation-open')
+                      ) {
+                        closeNavigation()
+                      }
+                    })
+
+                    // Close navigation on escape key
+                    document.addEventListener('keydown', function (event) {
+                      if (
+                        event.key === 'Escape' &&
+                        navigation.classList.contains('navigation-open')
+                      ) {
+                        closeNavigation()
+                        navigationToggle.focus()
+                      }
+                    })
+
+                    // Close navigation when clicking on links (mobile)
+                    const navigationLinks = navigationMenu.querySelectorAll('a')
+                    navigationLinks.forEach((link) => {
+                      link.addEventListener('click', function () {
+                        if (window.innerWidth <= 991) {
+                          closeNavigation()
+                        }
+                      })
+                    })
+
+                    // Handle resize events
+                    let resizeTimeout
+                    window.addEventListener('resize', function () {
+                      clearTimeout(resizeTimeout)
+                      resizeTimeout = setTimeout(function () {
+                        if (
+                          window.innerWidth > 991 &&
+                          navigation.classList.contains('navigation-open')
+                        ) {
+                          closeNavigation()
+                        }
+                      }, 150)
+                    })
+
+                    // Smooth scroll behavior for navigation links
+                    navigationLinks.forEach((link) => {
+                      if (link.getAttribute('href').startsWith('#')) {
+                        link.addEventListener('click', function (event) {
+                          event.preventDefault()
+                          const targetId = link.getAttribute('href').substring(1)
+                          const targetElement = document.getElementById(targetId)
+
+                          if (targetElement) {
+                            const navigationHeight = navigation.offsetHeight
+                            const targetPosition = targetElement.offsetTop - navigationHeight - 20
+
+                            window.scrollTo({
+                              top: targetPosition,
+                              behavior: 'smooth',
+                            })
+                          }
+                        })
+                      }
+                    })
+                  })()
+                </script>
+              </div>
+            </div>
+            <nav id="navigation" class="navigation">
+              <div class="navigation-container">
+                <div class="navigation-brand">
+                  <a href="index.html">
+                    <div
+                      aria-label="J&amp;G Advisory Homepage"
+                      class="navigation-logo"
+                    >
+                      <span class="navigation-logo-text">J&amp;G Advisory</span>
+                    </div>
+                  </a>
+                </div>
+                <div id="navigationMenu" class="navigation-menu">
+                  <ul class="navigation-list">
+                    <li class="navigation-item">
+                      <a href="#services">
+                        <div class="navigation-link"><span>Services</span></div>
+                      </a>
+                    </li>
+                    <li class="navigation-item">
+                      <a href="#about">
+                        <div class="navigation-link"><span>About</span></div>
+                      </a>
+                    </li>
+                    <li class="navigation-item">
+                      <a href="#expertise">
+                        <div class="navigation-link">
+                          <span>Expertise</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li class="navigation-item">
+                      <a href="#contact">
+                        <div class="navigation-link"><span>Contact</span></div>
+                      </a>
+                    </li>
+                  </ul>
+                  <div class="navigation-cta">
+                    <a href="#consultation">
+                      <div class="btn btn-primary">
+                        <span>Get Consultation</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+                <button
+                  id="navigationToggle"
+                  aria-label="Toggle navigation menu"
+                  aria-expanded="false"
+                  aria-controls="navigationMenu"
+                  class="navigation-toggle"
+                >
+                  <span
+                    class="navigation-navigation-toggle-icon1 navigation-toggle-menu"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M4 5h16M4 12h16M4 19h16"
+                      ></path>
+                    </svg>
+                  </span>
+                  <span class="navigation-navigation-toggle-icon2">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M18 6L6 18M6 6l12 12"
+                      ></path>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </nav>
+          </div>
+        </navigation-wrapper>
+        <div class="home-container2">
+          <div class="home-container3">
+            <style>
+                      @keyframes badge-glow {0% {box-shadow: --shadow-level-2;}
+              100% {box-shadow: var(--shadow-level-3),
+                      0 0 20px color-mix(in srgb, var(--color-accent) 30%, transparent);}}@keyframes pulse {0%,100% {opacity: 1;}
+              50% {opacity: 0.5;}}@keyframes feature-fade-in {from {opacity: 0;
+              transform: translateY(10px);}
+              to {opacity: 1;
+              transform: translateY(0);}}
+            </style>
+          </div>
+        </div>
+        <div class="home-container4">
+          <div class="home-container5">
+            <style>
+              400;500;600;700&display=swap');
+
+                :root {
+                --color-primary: #4f46e5;
+                --color-secondary: #6366f1;
+                --color-accent: #8b5cf6;
+                --color-neutral: #1f2937;
+                --color-surface: #111827;
+                --color-on-surface: #f9fafb;
+                --color-on-surface-secondary: #d1d5db;
+                --color-on-primary: #ffffff;
+                --color-surface-elevated: #1f2937;
+                --color-border: #374151;
+                --color-outline: #4b5563;
+                --color-overlay: rgba(17, 24, 39, 0.8);
+                --color-backplate: rgba(17, 24, 39, 0.9);
+                --color-scrim: rgba(0, 0, 0, 0.5);
+                --spacing-xs: 0.25rem;
+                --spacing-sm: 0.5rem;
+                --spacing-md: 1rem;
+                --spacing-lg: 1.5rem;
+                --spacing-xl: 2rem;
+                --spacing-2xl: 3rem;
+                --spacing-3xl: 4rem;
+                --spacing-4xl: 5rem;
+                --font-family-heading: 'Inter', sans-serif;
+                --font-family-body: 'Inter', sans-serif;
+                --font-size-base: 1rem;
+                --font-size-sm: 0.875rem;
+                --font-size-md: 1.125rem;
+                --font-size-lg: 1.25rem;
+                --font-size-xl: 1.5rem;
+                --font-size-2xl: 2rem;
+                --font-weight-regular: 400;
+                --font-weight-medium: 500;
+                --font-weight-semibold: 600;
+                --line-height-tight: 1.2;
+                --line-height-default: 1.5;
+                --letter-spacing-tight: -0.025em;
+                --letter-spacing-normal: 0;
+                --border-radius-none: 0;
+                --border-radius-sm: 0.25rem;
+                --border-radius-md: 0.5rem;
+                --border-radius-lg: 0.75rem;
+                --border-radius-xl: 1rem;
+                --border-radius-full: 9999px;
+                --shadow-level-1: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+                    0 1px 2px 0 rgba(0, 0, 0, 0.06);
+                --shadow-level-2: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+                    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+                --shadow-level-3: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+                    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+                --animation-curve-primary: cubic-bezier(0.4, 0, 0.2, 1);
+                --animation-duration-fast: 150ms;
+                --animation-duration-standard: 300ms;
+                --animation-duration-slow: 500ms;
+                --content-max-width: 72rem;
+                --section-gap: clamp(2rem, 4vw, 5rem);
+                --focus-ring: 0 0 0 2px var(--color-primary);
+                --elevated-contrast: var(--color-on-surface);
+                --accessible-primary-contrast: var(--color-on-primary);
+                --accessible-surface-foreground: var(--color-on-surface);
+                --accessible-surface-secondary: var(--color-on-surface-secondary);
+              }
+              * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+              }
+              body {
+                font-family: var(--font-family-body);
+                background-color: var(--color-surface);
+                color: var(--color-on-surface);
+                line-height: var(--line-height-default);
+                overflow-x: hidden;
+              }
+              @media (prefers-reduced-motion: reduce) {
+              *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+              }
+              }
+            </style>
+          </div>
+        </div>
+        <div class="home-container6">
+          <div class="home-container7">
+            <script defer="" data-name="homepage-interactions">
+              (function(){
+                // Form validation and interaction enhancements
+                const contactForm = document.querySelector('.contact-form')
+                const formInputs = document.querySelectorAll(
+                  '.form-group input, .form-group select, .form-group textarea'
+                )
+
+                // Add smooth scroll behavior to any anchor links
+                document.addEventListener('click', function (e) {
+                  if (e.target.matches('a[href^='#']')) {
+                    e.preventDefault()
+                    const targetId = e.target.getAttribute('href')
+                    const targetElement = document.querySelector(targetId)
+                    if (targetElement) {
+                      targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start',
+                      })
+                    }
+                  }
+                })
+
+                // Enhanced form interactions
+                if (contactForm) {
+                  // Add floating label effect
+                  formInputs.forEach((input) => {
+                    input.addEventListener('focus', function () {
+                      this.parentElement.classList.add('focused')
+                    })
+
+                    input.addEventListener('blur', function () {
+                      if (!this.value) {
+                        this.parentElement.classList.remove('focused')
+                      }
+                    })
+
+                    // Check for pre-filled values on load
+                    if (input.value) {
+                      input.parentElement.classList.add('focused')
+                    }
+                  })
+
+                  // Form submission handling
+                  contactForm.addEventListener('submit', function (e) {
+                    const submitButton = this.querySelector('button[type='submit']')
+                    const originalText = submitButton.textContent
+
+                    submitButton.textContent = 'Sending...'
+                    submitButton.disabled = true
+
+                    // Re-enable button after form submission attempt
+                    setTimeout(() => {
+                      submitButton.textContent = originalText
+                      submitButton.disabled = false
+                    }, 2000)
+                  })
+                }
+
+                // Parallax effect for hero background
+                const heroSection = document.querySelector('.hero-section')
+                const heroImage = document.querySelector('.hero-background-image')
+
+                if (heroSection && heroImage) {
+                  window.addEventListener('scroll', function () {
+                    const scrolled = window.pageYOffset
+                    const rate = scrolled * -0.5
+
+                    if (scrolled <= heroSection.offsetHeight) {
+                      heroImage.style.transform = `translate3d(0, ${rate}px, 0)`
+                    }
+                  })
+                }
+
+                // Intersection Observer for fade-in animations
+                const observerOptions = {
+                  threshold: 0.1,
+                  rootMargin: '0px 0px -50px 0px',
+                }
+
+                const observer = new IntersectionObserver(function (entries) {
+                  entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                      entry.target.style.opacity = '1'
+                      entry.target.style.transform = 'translateY(0)'
+                      observer.unobserve(entry.target)
+                    }
+                  })
+                }, observerOptions)
+
+                // Observe elements for animation
+                const animatedElements = document.querySelectorAll(
+                  '.info-item, .contact-form-container'
+                )
+                animatedElements.forEach((el) => {
+                  el.style.opacity = '0'
+                  el.style.transform = 'translateY(20px)'
+                  el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out'
+                  observer.observe(el)
+                })
+
+                // Add subtle hover effects to interactive elements
+                const interactiveElements = document.querySelectorAll('.info-item, .btn')
+                interactiveElements.forEach((element) => {
+                  element.addEventListener('mouseenter', function () {
+                    this.style.transform = 'translateY(-2px)'
+                  })
+
+                  element.addEventListener('mouseleave', function () {
+                    if (!this.classList.contains('btn')) {
+                      this.style.transform = 'translateY(0)'
+                    }
+                  })
+                })
+              })()
+            </script>
+          </div>
+        </div>
+        <div class="homepage-container">
+          <section id="hero" class="hero-section">
+            <div class="hero-background">
+              <div class="hero-image-overlay"></div>
+              <img
+                src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                alt="Professional business meeting"
+                class="hero-background-image"
+              />
+            </div>
+            <div class="hero-content">
+              <div class="hero-content-inner">
+                <div class="hero-logo-section">
+                  <div class="hero-logo">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                      >
+                        <rect width="16" height="20" x="4" y="2" rx="2"></rect>
+                        <path
+                          d="M8 6h8m0 8v4m0-8h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"
+                        ></path>
+                      </g>
+                    </svg>
+                  </div>
+                  <h1 class="hero-title">J&amp;G Advisory</h1>
+                </div>
+                <p class="hero-subtitle">
+                  Professional Accounting &amp; Business Advisory Services
+                </p>
+                <div class="hero-description">
+                  <p class="section-content">
+                    Expert financial guidance and strategic business advisory
+                    services tailored to help your business thrive. Our
+                    experienced team provides comprehensive accounting
+                    solutions, tax planning, and business consulting to drive
+                    your success.
+                  </p>
+                </div>
+                <div class="coming-soon-badge">
+                  <div class="badge-content">
+                    <div class="badge-pulse"></div>
+                    <span>Coming Soon</span>
+                  </div>
+                </div>
+                <div class="hero-features">
+                  <div class="feature-item">
+                    <div class="feature-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <rect
+                            width="16"
+                            height="20"
+                            x="4"
+                            y="2"
+                            rx="2"
+                          ></rect>
+                          <path
+                            d="M8 6h8m0 8v4m0-8h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"
+                          ></path>
+                        </g>
+                      </svg>
+                    </div>
+                    <span>Accounting Excellence</span>
+                  </div>
+                  <div class="feature-item">
+                    <div class="feature-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+                          <path d="m19 9l-5 5l-4-4l-3 3"></path>
+                        </g>
+                      </svg>
+                    </div>
+                    <span>Strategic Growth</span>
+                  </div>
+                  <div class="feature-item">
+                    <div class="feature-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                        ></path>
+                      </svg>
+                    </div>
+                    <span>Trusted Expertise</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section id="contact" class="contact-section">
+            <div class="contact-container">
+              <div class="contact-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">
+                  Ready to discuss your business needs? Contact us today to
+                  schedule a consultation.
+                </p>
+              </div>
+              <div class="contact-content">
+                <div class="contact-info">
+                  <div class="info-item">
+                    <div class="info-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                          ></path>
+                          <rect
+                            width="20"
+                            height="16"
+                            x="2"
+                            y="4"
+                            rx="2"
+                          ></rect>
+                        </g>
+                      </svg>
+                    </div>
+                    <div class="info-content">
+                      <h3>Email Us</h3>
+                      <p>hello@jgadvisory.com</p>
+                    </div>
+                  </div>
+                  <div class="info-item">
+                    <div class="info-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                        ></path>
+                      </svg>
+                    </div>
+                    <div class="info-content">
+                      <h3>Call Us</h3>
+                      <p>(555) 123-4567</p>
+                    </div>
+                  </div>
+                  <div class="info-item">
+                    <div class="info-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M16 3.128a4 4 0 0 1 0 7.744M22 21v-2a4 4 0 0 0-3-3.87"
+                          ></path>
+                          <circle cx="9" cy="7" r="4"></circle>
+                        </g>
+                      </svg>
+                    </div>
+                    <div class="info-content">
+                      <h3>Professional Team</h3>
+                      <p>Certified experts ready to help</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="contact-form-container">
+                  <form
+                    name="contact"
+                    method="POST"
+                    data-netlify="true"
+                    class="contact-form"
+                  >
+                    <input type="hidden" name="form-name" value="contact" />
+                    <div class="form-group">
+                      <label for="name">Full Name</label>
+                      <input
+                        type="text"
+                        id="name"
+                        name="true"
+                        required="true"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="email">Email Address</label>
+                      <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required="true"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="company">Company</label>
+                      <input type="text" id="company" name="company" />
+                    </div>
+                    <div class="form-group">
+                      <label for="phone">Phone Number</label>
+                      <input type="tel" id="phone" name="phone" />
+                    </div>
+                    <div class="form-group">
+                      <label for="service">Service Interest</label>
+                      <select id="service" name="service">
+                        <option value="true">Select a service...</option>
+                        <option value="accounting">Accounting Services</option>
+                        <option value="tax-planning">Tax Planning</option>
+                        <option value="business-advisory">
+                          Business Advisory
+                        </option>
+                        <option value="financial-consulting">
+                          Financial Consulting
+                        </option>
+                        <option value="other">Other</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="message">Message</label>
+                      <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Tell us about your business needs..."
+                      ></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                      Send Message
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+          <footer class="footer-section1">
+            <div class="footer-container1">
+              <div class="footer-content">
+                <div class="footer-logo1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <rect width="16" height="20" x="4" y="2" rx="2"></rect>
+                      <path
+                        d="M8 6h8m0 8v4m0-8h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"
+                      ></path>
+                    </g>
+                  </svg>
+                  <span>J&amp;G Advisory</span>
+                </div>
+                <div class="footer-divider"></div>
+                <div class="footer-copyright1">
+                  <p>&amp;copy; 2025 J&amp;G Advisory. All rights reserved.</p>
+                </div>
+              </div>
+            </div>
+          </footer>
+        </div>
+        <footer-wrapper class="footer-wrapper">
+          <!--Footer component-->
+          <div class="footer-container">
+            <footer class="footer">
+              <div class="footer-main">
+                <div class="footer-container">
+                  <div class="footer-section footer-company">
+                    <div class="footer-logo">
+                      <h3 class="footer-brand-name">J&amp;G Advisory</h3>
+                      <p class="footer-tagline">Trusted Financial Expertise</p>
+                    </div>
+                    <p class="footer-description">
+                      Professional accounting and business advisory services
+                      designed to help your business thrive. We provide
+                      comprehensive financial solutions with integrity and
+                      expertise.
+                    </p>
+                    <div class="footer-certifications">
+                      <div class="footer-cert-item">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <path
+                              d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                            ></path>
+                            <path d="m9 12l2 2l4-4"></path>
+                          </g>
+                        </svg>
+                        <span>Licensed CPA</span>
+                      </div>
+                      <div class="footer-cert-item">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <path
+                              d="m15.477 12.89l1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"
+                            ></path>
+                            <circle cx="12" cy="8" r="6"></circle>
+                          </g>
+                        </svg>
+                        <span>AICPA Member</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="footer-section footer-services">
+                    <h4 class="footer-section-title">Our Services</h4>
+                    <ul class="footer-links">
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Tax Planning &amp; Preparation</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Financial Consulting</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Business Advisory</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Audit &amp; Assurance</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Bookkeeping Services</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Payroll Management</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-section footer-resources">
+                    <h4 class="footer-section-title">Resources</h4>
+                    <ul class="footer-links">
+                      <li>
+                        <a href="#">
+                          <div class="footer-link"><span>About Us</span></div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Client Portal</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Tax Calendar</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Financial Resources</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Privacy Policy</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-link">
+                            <span>Terms of Service</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-section footer-contact">
+                    <h4 class="footer-section-title">Contact Information</h4>
+                    <div class="footer-contact-info">
+                      <div class="footer-contact-item">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                          ></path>
+                        </svg>
+                        <a href="tel:+1234567890">
+                          <div class="footer-contact-link">
+                            <span>(123) 456-7890</span>
+                          </div>
+                        </a>
+                      </div>
+                      <div class="footer-contact-item">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <path
+                              d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                            ></path>
+                            <rect
+                              width="20"
+                              height="16"
+                              x="2"
+                              y="4"
+                              rx="2"
+                            ></rect>
+                          </g>
+                        </svg>
+                        <a href="mailto:info@jgadvisory.com?subject=">
+                          <div class="footer-contact-link">
+                            <span>info@jgadvisory.com</span>
+                          </div>
+                        </a>
+                      </div>
+                      <div class="footer-contact-item">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <path
+                              d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                            ></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                          </g>
+                        </svg>
+                        <span class="footer-address">
+                          <span>123 Business District</span>
+                          <br />
+                          <span>Professional Plaza, Suite 200</span>
+                        </span>
+                      </div>
+                    </div>
+                    <div class="footer-social">
+                      <h5 class="footer-social-title">Connect With Us</h5>
+                      <div class="footer-social-links">
+                        <a href="#">
+                          <div aria-label="LinkedIn" class="footer-social-link">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <g
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                              >
+                                <path
+                                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6M2 9h4v12H2z"
+                                ></path>
+                                <circle cx="4" cy="4" r="2"></circle>
+                              </g>
+                            </svg>
+                          </div>
+                        </a>
+                        <a href="#">
+                          <div aria-label="Twitter" class="footer-social-link">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6c2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4c-.9-4.2 4-6.6 7-3.8c1.1 0 3-1.2 3-1.2"
+                              ></path>
+                            </svg>
+                          </div>
+                        </a>
+                        <a href="#">
+                          <div aria-label="Facebook" class="footer-social-link">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                              ></path>
+                            </svg>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="footer-bottom">
+                <div class="footer-container">
+                  <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                      <p>
+                        &amp;copy; 2025 J&amp;G Advisory. All rights reserved.
+                      </p>
+                    </div>
+                    <div class="footer-legal-links">
+                      <a href="#">
+                        <div class="footer-legal-link">
+                          <span>Privacy Policy</span>
+                        </div>
+                      </a>
+                      <a href="#">
+                        <div class="footer-legal-link">
+                          <span>Terms of Service</span>
+                        </div>
+                      </a>
+                      <a href="#">
+                        <div class="footer-legal-link">
+                          <span>Cookie Policy</span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </footer>
+          </div>
+        </footer-wrapper>
+        <a href="https://play.teleporthq.io/signup">
+          <div aria-label="Sign up to TeleportHQ" class="home-container8">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 19 21"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="home-icon38"
+            >
+              <path
+                d="M9.1017 4.64355H2.17867C0.711684 4.64355 -0.477539 5.79975 -0.477539 7.22599V13.9567C-0.477539 15.3829 0.711684 16.5391 2.17867 16.5391H9.1017C10.5687 16.5391 11.7579 15.3829 11.7579 13.9567V7.22599C11.7579 5.79975 10.5687 4.64355 9.1017 4.64355Z"
+                fill="#B23ADE"
+              ></path>
+              <path
+                d="M10.9733 12.7878C14.4208 12.7878 17.2156 10.0706 17.2156 6.71886C17.2156 3.3671 14.4208 0.649963 10.9733 0.649963C7.52573 0.649963 4.73096 3.3671 4.73096 6.71886C4.73096 10.0706 7.52573 12.7878 10.9733 12.7878Z"
+                fill="#FF5C5C"
+              ></path>
+              <path
+                d="M17.7373 13.3654C19.1497 14.1588 19.1497 15.4634 17.7373 16.2493L10.0865 20.5387C8.67402 21.332 7.51855 20.6836 7.51855 19.0968V10.5141C7.51855 8.92916 8.67402 8.2807 10.0865 9.07221L17.7373 13.3654Z"
+                fill="#2874DE"
+              ></path>
+            </svg>
+            <span class="home-text28">Built in TeleportHQ</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
